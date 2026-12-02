@@ -1,0 +1,11 @@
+make thorough research on VCS version control system
+the why - why we need it
+-advantages and disadvantages
+
+types
+-examples
+-differences
+
+cvcs
+dvcs
+lvcs

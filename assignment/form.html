@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Responsive Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Get in Touch</h2>
+    <p>Please fill out the form below and we will contact you shortly.</p>
+    
+    <form class="main-form" action="#" method="POST">
+      <!-- 2-column layout row -->
+      <div class="form-group">
+        <label for="first-name">First Name</label>
+        <input type="text" id="first-name" name="first_name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="last-name">Last Name</label>
+        <input type="text" id="last-name" name="last_name" required>
+      </div>
+
+      <!-- Full-width rows -->
+      <div class="form-group full-width">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone">
+      </div>
+
+      <div class="form-group full-width">
+        <label for="subject">Reason for Contact</label>
+        <select id="subject" name="subject">
+          <option value="general">General Inquiry</option>
+          <option value="support">Technical Support</option>
+          <option value="sales">Sales & Pricing</option>
+        </select>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+      </div>
+
+      <div class="form-group full-width checkbox-group">
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the privacy policy</label>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Form</button>
+    </form>
+  </div>
+
+</body>
+</html>

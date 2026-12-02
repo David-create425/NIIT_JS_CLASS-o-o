@@ -1,0 +1,38 @@
+        RULES WHEN USIN JS
+1.Use the right casing(camel casing and snake casing)
+2.variables shouldnt start with numbers or symbols
+3.do not leave space
+
+        TYPES OF DATA TYPES
+primitive data types are data types that connot be changed but manipulated.
+-strings
+-numbers
+-boolean
+-underfined
+-null
+
+Non primitive
+-Arrays
+-object
+
+
+DOM(document object model) is programming interface that allows you to use javascript manipulate your HTML
+
+foreach
+map
+filter
+some
+every
+find
+findindex
+
+GITHUB
+-Branches; this is a seperate line of development that allows developers to add features fix bugs
+without affecting the main code.
+
+-Types
+->Main/default
+->Develop/testing
+->features
+
+to update files use git push <url>
